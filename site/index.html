@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#181e20" />
+    <meta
+      name="description"
+      content="Атлас проектов Абдул-Кадыра Евлоева: сайты, Telegram-боты, учебные платформы, игры и инструменты."
+    />
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Атлас проектов — TETRIX8</title>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap bar">
+        <a class="brand" href="./"
+          ><img src="mark.svg" alt="" width="34" height="34" />TETRIX8</a
+        >
+        <nav aria-label="Главное меню">
+          <a href="#catalog">Каталог</a
+          ><a href="https://github.com/TETRIX8/TETRIX8#readme" class="about"
+            >Обо мне</a
+          ><a class="git" href="https://github.com/TETRIX8">GitHub ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap scene">
+          <div class="intro">
+            <p class="byline"><span></span> Абдул-Кадыр Евлоев</p>
+            <h1>Атлас<br /><em>проектов</em></h1>
+            <p class="lead">
+              Мои сайты, боты, игры и инструменты.<br />Выберите направление на
+              карте или найдите проект по названию.
+            </p>
+            <a class="jump" href="#catalog"
+              >Смотреть проекты <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <div class="map" id="map">
+            <div id="terrain" aria-hidden="true"></div>
+            <div id="markers" aria-label="Направления на карте"></div>
+            <div class="legend">
+              <span class="live-dot"></span
+              ><span id="map-caption">Карта направлений</span>
+            </div>
+            <button
+              id="rotate"
+              class="rotate"
+              type="button"
+              aria-label="Повернуть карту"
+              title="Повернуть карту"
+              hidden
+            >
+              ↻
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="wrap catalog" id="catalog">
+        <div class="section-head">
+          <h2>Каталог проектов</h2>
+          <span id="summary"></span>
+        </div>
+        <div class="layout">
+          <aside>
+            <h3>Направления</h3>
+            <div id="categories" aria-label="Фильтр по направлению"></div>
+            <label class="mobile-dir" for="select"
+              >Направление<select id="select"></select
+            ></label>
+          </aside>
+          <div class="results">
+            <div class="search">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <circle cx="10.5" cy="10.5" r="6.6" />
+                <path d="m16 16 5 5" /></svg
+              ><input
+                id="query"
+                type="search"
+                aria-label="Поиск по названию проекта"
+                placeholder="Поиск по названию проекта…"
+                autocomplete="off"
+              /><kbd aria-hidden="true">/</kbd>
+            </div>
+            <div class="result-head">
+              <span id="count" role="status">Загружаем проекты…</span
+              ><button type="button" id="reset" hidden>
+                Сбросить фильтры ×
+              </button>
+            </div>
+            <div id="cards"></div>
+            <p id="empty" hidden>
+              Попробуйте другое название или выберите другое направление.
+            </p>
+            <button type="button" id="more" hidden>Показать ещё</button>
+            <noscript
+              >Для поиска нужен JavaScript.
+              <a href="https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md"
+                >Открыть текстовый каталог</a
+              >.</noscript
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <b>TETRIX8</b><a href="https://t.me/TETRIX8">Написать в Telegram ↗</a
+      ><a
+        href="https://github.com/search?q=user%3ATETRIX8+is%3Aprivate&amp;type=repositories"
+        >Закрытые проекты ↗</a
+      >
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

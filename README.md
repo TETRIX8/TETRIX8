@@ -4,7 +4,7 @@
 
 Братья, привет! Я делаю сайты, Telegram-ботов и сервисы на Python. Мне нравится собирать проект целиком. В Berkat New я связал сбор объявлений с витриной, а в TetrixFilm — плеер с комнатой, чтобы друзья могли смотреть фильм одновременно.
 
-**[Открыть каталог · 130 публичных репозиториев](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md)**　·　[Написать в Telegram](https://t.me/TETRIX8)　·　[Код личного сайта](https://github.com/TETRIX8/tetrixuno)
+**[Открыть 3D-атлас с поиском](https://tetrix8.github.io/TETRIX8/)**　·　**[Открыть каталог · 130 публичных репозиториев](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md)**　·　[Написать в Telegram](https://t.me/TETRIX8)　·　[Код личного сайта](https://github.com/TETRIX8/tetrixuno)
 
 ## С чего начать
 
