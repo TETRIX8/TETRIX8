@@ -2,25 +2,70 @@ name: Publish project atlas
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'PROJECTS.md', '.github/workflows/atlas-pages.yml']
+    paths: ['site/**', 'PROJECTS.md', 'scripts/sync_atlas.py', '.github/workflows/atlas-pages.yml']
+  schedule:
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: atlas-pages
   cancel-in-progress: false
 jobs:
-  publish:
+  sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      publish: ${{ steps.version.outputs.publish }}
+      revision: ${{ steps.version.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Synchronize public repositories
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_atlas.py
+      - name: Save updated catalog
+        run: |
+          git add -- PROJECTS.md README.md site/names.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Обновить каталог публичных проектов'
+            git push origin HEAD:main
+          fi
+      - id: version
+        env:
+          TRIGGER: ${{ github.event_name }}
+        run: |
+          revision=$(git rev-parse HEAD)
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          publish=true
+          if [ "$TRIGGER" = schedule ]; then
+            live=$(curl --fail --silent --max-time 15 "https://tetrix8.github.io/TETRIX8/atlas-version.txt?rev=$revision") || live=""
+            if [ "$live" = "$revision" ]; then publish=false; fi
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: sync
+    if: needs.sync.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.sync.outputs.revision }}
       - uses: actions/configure-pages@v5
-      - run: cp PROJECTS.md site/catalog.md
+      - name: Prepare site
+        run: |
+          cp PROJECTS.md site/catalog.md
+          git rev-parse HEAD > site/atlas-version.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

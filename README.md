@@ -4,7 +4,7 @@
 
 Братья, привет! Я делаю сайты, Telegram-ботов и сервисы на Python. Мне нравится собирать проект целиком. В Berkat New я связал сбор объявлений с витриной, а в TetrixFilm — плеер с комнатой, чтобы друзья могли смотреть фильм одновременно.
 
-**[Открыть 3D-атлас с поиском](https://tetrix8.github.io/TETRIX8/)**　·　**[Открыть каталог · 130 публичных репозиториев](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md)**　·　[Написать в Telegram](https://t.me/TETRIX8)　·　[Код личного сайта](https://github.com/TETRIX8/tetrixuno)
+**[Открыть 3D-атлас с поиском](https://tetrix8.github.io/TETRIX8/)**　·　**[Открыть каталог · проектов — 130](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md)**　·　[Написать в Telegram](https://t.me/TETRIX8)　·　[Код личного сайта](https://github.com/TETRIX8/tetrixuno)
 
 ## С чего начать
 
@@ -45,6 +45,14 @@
 - **[Форки и проекты сообщества](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#forks)** (20) — сохранённые проекты других авторов.
 
 Закрытые работы доступны через [поиск по приватным репозиториям](https://github.com/search?q=user%3ATETRIX8+is%3Aprivate&type=repositories) после входа в аккаунт с доступом.
+
+## Как добавить работу в атлас
+
+Публичные репозитории аккаунта попадают в каталог автоматически. GitHub Actions проверяет список каждые 15 минут. Поиск работает по имени репозитория и заголовку README.
+
+Направление определяется по темам GitHub, названию и описанию проекта, а также по началу README. Чтобы точно задать раздел для нового проекта, добавь одну тему в **About → Topics**: `atlas-web`, `atlas-education`, `atlas-data`, `atlas-media`, `atlas-ai`, `atlas-infra`, `atlas-games`, `atlas-archive` или `atlas-forks`. При нехватке данных проект появляется в разделе «Материалы, архивы и заготовки». После уточнения описания или темы следующий запуск пересмотрит направление.
+
+[Запустить синхронизацию вручную](https://github.com/TETRIX8/TETRIX8/actions/workflows/atlas-pages.yml) можно через **Run workflow**.
 
 ## Связь
 

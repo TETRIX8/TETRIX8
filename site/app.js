@@ -64,7 +64,10 @@ function parseCatalog(md, names) {
       name,
       title: names[name] || name,
       url: link?.[2],
-      description: row[2],
+      description: / <!-- atlas:auto:[0-9a-f]{16} -->$/.test(row[2])
+        ? row[2].replace(/ <!-- atlas:auto:[0-9a-f]{16} -->$/, "")
+            .replaceAll("&lt;", "<").replaceAll("&gt;", ">").replaceAll("&amp;", "&")
+        : row[2],
       group,
     });
     group.count++;
@@ -200,8 +203,8 @@ async function start() {
   initControls();
   render();
   $("summary").textContent =
-    state.projects.length +
-    " проектов · " +
+    state.projects.length + " " + plural(state.projects.length, ["проект", "проекта", "проектов"]) +
+    " · " +
     state.groups.length +
     " направлений";
   const map = await import("./terrain.js");
