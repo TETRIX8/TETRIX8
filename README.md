@@ -1,34 +1,53 @@
-# Братья, я TETRIX8
+![TETRIX8 · Атлас проектов](https://raw.githubusercontent.com/TETRIX8/TETRIX8/main/assets/portfolio-cover.svg)
 
-Делаю сайты, Telegram-ботов и скрипты на Python. Из моих работ — Campus Desk для заявок кампуса, Berkat New для объявлений и TetrixFilm для просмотра кино.
+# Абдул-Кадыр Евлоев · TETRIX8
 
-`#python` `#веб` `#telegram`
+Братья, привет! Я делаю сайты, Telegram-ботов и сервисы на Python. Мне нравится собирать проект целиком. В Berkat New я связал сбор объявлений с витриной, а в TetrixFilm — плеер с комнатой, чтобы друзья могли смотреть фильм одновременно.
 
-## Связаться со мной
+**[Открыть каталог · 130 публичных репозиториев](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md)**　·　[Написать в Telegram](https://t.me/TETRIX8)　·　[Код личного сайта](https://github.com/TETRIX8/tetrixuno)
 
-[Telegram](https://t.me/TETRIX8) · [Почта](mailto:tetrixuno@gmail.com) · [AK Project](https://akproject.lovable.app/)
+## С чего начать
 
-Учусь в Школе 21. Открыт к совместным проектам по веб-разработке и автоматизации.
+| Проект | Что я сделал |
+| --- | --- |
+| [Berkat New](https://github.com/TETRIX8/berkatnew) | Связал Python-парсер с сайтом объявлений. Парсер сохраняет страницы в JSON, а витрина показывает собранные карточки. |
+| [MOKSUHUB](https://github.com/TETRIX8/codecraftak) | Собрал площадку для колледжа. Студент выбирает задачу, отправляет решение, проверяет работы других и видит свой результат в рейтинге. |
+| [TetrixFilm · смотреть вместе](https://github.com/TETRIX8/balancer-watch) | Сделал комнаты с общим плеером. Когда один зритель ставит фильм на паузу, остальные остаются на том же моменте. Для разговора есть чат и голос по WebRTC. |
+| [Campus Desk](https://github.com/TETRIX8/newdesk) | Сделал интерфейс службы заявок кампуса. У заявителя, исполнителя и руководителя разные задачи, поэтому каждому нужен свой экран. |
+| [AMANTER](https://github.com/TETRIX8/amanter) | Сделал витрину цветов и подарков для магазина в Назрани. У посетителя есть каталог, у администратора — отдельный вход и статистика. |
+| [ГӀалгӀай](https://github.com/TETRIX8/testgame) | Собрал открытый мир по Ингушетии. По Магасу, Назрани и горным дорогам Джейраха можно идти пешком или ехать. |
 
-## С чем работаю
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Tetrix8&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Tetrix8&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tetrix8&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Что я умею
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Tetrix8&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+| Направление | С чем работаю | Где посмотреть |
+| --- | --- | --- |
+| Веб-интерфейсы | React, TypeScript, Next.js, Vite, HTML и CSS. Делаю каталоги, формы, кабинеты и панели для сотрудников. | [Кабинет рассрочки](https://github.com/TETRIX8/project-h4) · [Калькулятор окон](https://github.com/TETRIX8/fabrikaokon) |
+| Сервер и базы данных | Пишу API на Python, связываю обработчики с моделями данных. Работал с FastAPI, Flask, SQLAlchemy, SQLite, PostgreSQL и Supabase. | [Панель Keitaro](https://github.com/TETRIX8/adrobot-campaign-console) · [LinkLite](https://github.com/TETRIX8/linklite-esof401) · [Tap Game](https://github.com/TETRIX8/akproject-ithub-potolok-site) |
+| Сбор и обработка данных | Разбираю карточки товаров, сохраняю результаты в JSON, сравниваю выгрузки и отправляю уведомления об изменениях. | [Парсеры магазинов](https://github.com/TETRIX8/ParsingShops) · [Instagram Watch](https://github.com/TETRIX8/insta) |
+| Telegram и медиа | Делаю ботов с клавиатурами, инлайн-поиском и выбором качества. Для обработки медиа использую FFmpeg и yt-dlp. | [YouTube-бот](https://github.com/TETRIX8/youtube_telegram_bot) · [InstaSave](https://github.com/TETRIX8/Vercelinsta-) · [FluxTube](https://github.com/TETRIX8/youtubesave) |
+| Работа в реальном времени | Связываю действия участников одной комнаты и подключаю голосовую связь через WebRTC. | [Комната просмотра](https://github.com/TETRIX8/balancer-watch) |
+| Интеграции с моделями | Оборачиваю запросы к моделям в Python-библиотеки и подключаю генерацию изображений к веб-интерфейсу. | [Библиотека AKGPT](https://github.com/TETRIX8/akgpt) · [FusionBrain в браузере](https://github.com/TETRIX8/akgenerate) |
+| Развёртывание | Настраиваю Nginx и HTTPS, упаковываю сервисы в Docker Compose и запускаю обновления по расписанию через GitHub Actions. | [Nginx и HTTPS](https://github.com/TETRIX8/localhost-https) · [Контейнерная сборка](https://github.com/TETRIX8/Mtproxymax-Avtorun) · [Обновление по расписанию](https://github.com/TETRIX8/mtproxy-list-updater) |
+| Учебные платформы и игры | Проектирую задания, рейтинги и проверку результатов. Работаю с GraphQL, когда нужны данные учебного дневника. | [Дневник NewLXP](https://github.com/TETRIX8/lxpapi2) · [Тап-игра для студентов](https://github.com/TETRIX8/akproject-ithub-potolok-site) |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Учусь в **Школе 21**. [Здесь мои учебные работы на C](https://github.com/TETRIX8/s21-school). В моём техническом профиле также есть C#, Java, .NET, Pandas, Apache, Google Cloud, Cloudflare и AWS.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Tetrix8&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Все проекты по направлениям
 
----
-[![](https://visitcount.itsvg.in/api?id=Tetrix8&icon=0&color=0)](https://visitcount.itsvg.in)
+- **[Сайты и сервисы](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#web)** (14) — магазины, кабинеты, портфолио.
+- **[Образование и кампус](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#education)** (20) — курсы, дневники, тесты, работа преподавателя.
+- **[Парсеры и данные](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#data)** (8) — объявления, каталоги магазинов, рецепты.
+- **[Кино, видео и Telegram](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#media)** (22) — совместный просмотр, плееры, боты.
+- **[Модели и генерация](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#ai)** (10) — библиотеки, генерация текста и изображений.
+- **[Сети и эксплуатация](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#infra)** (20) — серверы, прокси, мониторинг и развёртывание.
+- **[Игры и прототипы](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#games)** (7) — браузерные игры и эксперименты.
+- **[Материалы, архивы и заготовки](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#archive)** (9) — учебные файлы и ранние работы.
+- **[Форки и проекты сообщества](https://github.com/TETRIX8/TETRIX8/blob/main/PROJECTS.md#forks)** (20) — сохранённые проекты других авторов.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Закрытые работы доступны через [поиск по приватным репозиториям](https://github.com/search?q=user%3ATETRIX8+is%3Aprivate&type=repositories) после входа в аккаунт с доступом.
 
-![Анимация профиля](./хас1.gif)
+## Связь
+
+Для вопросов по проектам и совместной работы — [Telegram @TETRIX8](https://t.me/TETRIX8) или [tetrixuno@gmail.com](mailto:tetrixuno@gmail.com).
+
+`#Python` `#TypeScript` `#Telegram` `#WebRTC` `#DevOps`
